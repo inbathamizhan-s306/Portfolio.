@@ -1,30 +1,53 @@
-# Portfolio.
-Personal portfolio of Inbathamizhan S, a Chennai-based digital marketer skilled in SEO, social media marketing, content strategy and Meta Ads.
-
 # Inbathamizhan S | Digital Marketing Portfolio
 
-Personal portfolio of Inbathamizhan S, a digital marketer based in Chennai, working across SEO, social media marketing, content strategy and Meta Ads.
+A personal portfolio showcasing my skills, experience, projects, and certifications in **Digital Marketing**, with a focus on SEO, Social Media Marketing, Content Strategy, and Meta Ads.
 
-**Live site:** https://inbathamizhan-s306.github.io/Portfolio./
+**Live Portfolio:** [Visit Website](https://inbathamizhan-s306.github.io/Portfolio./)
 
-## Pages
-- **Home:** introduction and highlights
-- **About:** story, marketing workflow and goal-based plans
-- **Experience:** professional roles and internships
-- **Skills:** tools and methods by discipline
-- **Certifications:** digital marketing certifications
-- **Education:** engineering degree, 12th and 10th standard
-- **Contact:** email, WhatsApp and resume
+---
 
-## Features
-- Responsive layout for desktop and mobile
-- Resume viewer with PDF download
-- Contact form with email and WhatsApp options
-- Light accent colour for each page, with subtle animations
+## About the Portfolio
 
-## Built with
-HTML, CSS and JavaScript. No build step required.
+Welcome to my digital portfolio! I am **Inbathamizhan S**, a Chennai-based digital marketing professional passionate about building effective online strategies, improving brand visibility, and creating engaging digital experiences.
+
+This portfolio highlights my professional journey, technical skills, practical experience, and continuous learning in the digital marketing field.
+
+## Portfolio Sections
+
+- **Home:** Professional introduction and key highlights.
+- **About:** Background, marketing approach, and career objectives.
+- **Experience:** Professional experience, internships, and practical contributions.
+- **Skills:** Digital marketing tools, platforms, and core competencies.
+- **Certifications:** Industry-relevant certifications and achievements.
+- **Education:** Academic qualifications and educational background.
+- **Contact:** Contact information, LinkedIn profile, and resume.
+
+## Key Features
+
+- Fully responsive design for desktop, tablet, and mobile devices.
+- Clean, modern, and user-friendly interface.
+- Dedicated sections for professional experience and skills.
+- Integrated resume viewer with PDF download functionality.
+- Contact options through email and WhatsApp.
+- Subtle animations and page-specific accent colours.
+- Easy navigation across all portfolio sections.
+
+## Technologies Used
+
+- **HTML5** – Website structure
+- **CSS3** – Styling, layout, and responsive design
+- **JavaScript** – Interactive elements and functionality
+- **GitHub Pages** – Website hosting and deployment
 
 ## Contact
-- Email: inbathamizhan30@gmail.com
-- LinkedIn: https://www.linkedin.com/in/inba-seo/
+
+- **Name:** Inbathamizhan S
+- **Location:** Chennai, Tamil Nadu, India
+- **Email:** [inbathamizhan30@gmail.com](mailto:inbathamizhan30@gmail.com)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/inba-seo/)
+
+---
+
+Thank you for visiting my portfolio. Feel free to explore my work and connect with me for professional opportunities and collaborations.
+
+**© Inbathamizhan S. All rights reserved.**
