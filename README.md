@@ -5,7 +5,7 @@ Personal portfolio of Inbathamizhan S, a Chennai-based digital marketer skilled 
 
 Personal portfolio of Inbathamizhan S, a digital marketer based in Chennai, working across SEO, social media marketing, content strategy and Meta Ads.
 
-**Live site:** https://<your-username>.github.io/portfolio/
+**Live site:** https://inbathamizhan-s306.github.io/Portfolio./
 
 ## Pages
 - **Home:** introduction and highlights
